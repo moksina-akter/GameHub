@@ -1,0 +1,162 @@
+[
+  {
+    "id": "1",
+    "title": "Player Unknown’s Battle Ground (PUBG)",
+    "coverPhoto": "https://i.ibb.co.com/nqwYtqLG/images.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
+    "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
+    "ratings": "4.5",
+    "developer": "Krafton"
+  },
+  {
+    "id": "2",
+    "title": "Fortnite",
+    "coverPhoto": "https://i.ibb.co.com/5gv8j3nc/maxresdefault.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.epicgames.com/fortnite",
+    "description": "A colorful and creative battle royale game where you can build, fight, and survive with friends.",
+    "ratings": "4.7",
+    "developer": "Epic Games"
+  },
+  {
+    "id": "3",
+    "title": "Valorant",
+    "coverPhoto": "https://i.ibb.co.com/kgCtsxRm/r-Mn-Kg-SJrn78-Xxb-Dhd-QTmgh.jpg",
+    "category": "FPS",
+    "downloadLink": "https://playvalorant.com/",
+    "description": "Valorant blends tactical shooting with character abilities, creating a dynamic and competitive experience.",
+    "ratings": "4.6",
+    "developer": "Riot Games"
+  },
+  {
+    "id": "4",
+    "title": "Minecraft",
+    "coverPhoto": "https://i.ibb.co.com/gZvPcpyK/minecraft-1639513933156.jpg",
+    "category": "Sandbox",
+    "downloadLink": "https://www.minecraft.net/",
+    "description": "Explore infinite worlds, build everything from simple homes to grand castles in this pixel adventure.",
+    "ratings": "4.9",
+    "developer": "Mojang Studios"
+  },
+  {
+    "id": "5",
+    "title": "Among Us",
+    "coverPhoto": "https://i.ibb.co.com/Y48n9HLG/among-us-pictures-ufr7q747qruthqf6.jpg",
+    "category": "Party",
+    "downloadLink": "https://innersloth.com/",
+    "description": "Find the impostor among your crewmates in this fun, chaotic, and suspicious space adventure.",
+    "ratings": "4.3",
+    "developer": "Innersloth"
+  },
+  {
+    "id": "6",
+    "title": "Call of Duty: Mobile",
+    "coverPhoto": "https://i.ibb.co.com/hxX9t0jJ/images-1.jpg",
+    "category": "FPS",
+    "downloadLink": "https://www.callofduty.com/mobile",
+    "description": "COD Mobile brings iconic maps, weapons, and fast-paced multiplayer to your fingertips.",
+    "ratings": "4.6",
+    "developer": "Activision"
+  },
+  {
+    "id": "7",
+    "title": "Genshin Impact",
+    "coverPhoto": "https://i.ibb.co.com/h3hhzB6/genshin-impact-button-fin-1601346152039.jpg",
+    "category": "RPG",
+    "downloadLink": "https://genshin.hoyoverse.com/",
+    "description": "Explore a vast open world filled with magic, mystery, and unforgettable characters.",
+    "ratings": "4.8",
+    "developer": "HoYoverse"
+  },
+  {
+    "id": "8",
+    "title": "Apex Legends",
+    "coverPhoto": "https://i.ibb.co.com/4RMCdgSX/apex-legends-pictures-1uyhj1h7a5x9zs2w.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://www.ea.com/games/apex-legends",
+    "description": "A squad-based battle royale with unique heroes and fast, fluid gameplay.",
+    "ratings": "4.6",
+    "developer": "Respawn Entertainment"
+  },
+  {
+    "id": "9",
+    "title": "Stardew Valley",
+    "coverPhoto": "https://i.ibb.co.com/dsppdFFj/images-2.jpg",
+    "category": "Simulation",
+    "downloadLink": "https://www.stardewvalley.net/",
+    "description": "Build your farm, fall in love, and live the simple country life in this relaxing indie gem.",
+    "ratings": "4.7",
+    "developer": "ConcernedApe"
+  },
+  {
+    "id": "10",
+    "title": "Rocket League",
+    "coverPhoto": "https://i.ibb.co.com/DgpyHfQM/images-3.jpg",
+    "category": "Sports",
+    "downloadLink": "https://www.rocketleague.com/",
+    "description": "High-octane car soccer action with insane stunts and fast-paced multiplayer matches.",
+    "ratings": "4.4",
+    "developer": "Psyonix"
+  },
+  {
+    "id": "11",
+    "title": "Hades",
+    "coverPhoto": "https://i.ibb.co.com/nsWhSQdk/360-F-582685167-f-Ip-ZJdyw-Itp-OTfheab2z3r-HNi49-Qw-Aor.jpg",
+    "category": "Action RPG",
+    "downloadLink": "https://www.supergiantgames.com/games/hades/",
+    "description": "Battle through the Underworld as Zagreus in this award-winning rogue-like adventure.",
+    "ratings": "4.8",
+    "developer": "Supergiant Games"
+  },
+  {
+    "id": "12",
+    "title": "Cyberpunk 2077",
+    "coverPhoto": "https://i.ibb.co.com/Q3mysLx1/Cyberpunk-2077-box-art.jpg",
+    "category": "RPG",
+    "downloadLink": "https://www.cyberpunk.net/",
+    "description": "A futuristic open-world RPG filled with neon lights, chaos, and deep storytelling.",
+    "ratings": "4.2",
+    "developer": "CD Projekt Red"
+  },
+  {
+    "id": "13",
+    "title": "The Witcher 3: Wild Hunt",
+    "coverPhoto": "https://i.ibb.co.com/Ndqp8vXr/MV5-BMjg3-OTc3-MTcx-Nl5-BMl5-Ban-Bn-Xk-Ft-ZTgw-MDg0-Njk1-NTM-V1.jpg",
+    "category": "RPG",
+    "downloadLink": "https://thewitcher.com/en/witcher3",
+    "description": "Play as Geralt of Rivia and embark on an epic journey through a war-torn fantasy world.",
+    "ratings": "4.9",
+    "developer": "CD Projekt Red"
+  },
+  {
+    "id": "14",
+    "title": "Clash of Clans",
+    "coverPhoto": "https://i.ibb.co.com/xqRNn3nP/images-4.jpg",
+    "category": "Strategy",
+    "downloadLink": "https://supercell.com/en/games/clashofclans/",
+    "description": "Build your village, train troops, and battle millions of players worldwide.",
+    "ratings": "4.6",
+    "developer": "Supercell"
+  },
+  {
+    "id": "15",
+    "title": "Subway Surfers",
+    "coverPhoto": "https://i.ibb.co.com/k2LwZSZC/530759.jpg",
+    "category": "Arcade",
+    "downloadLink": "https://www.kiloo.com/games/subway-surfers/",
+    "description": "Run, dodge, and jump through trains in this endless runner classic.",
+    "ratings": "4.4",
+    "developer": "Kiloo & SYBO"
+  },
+  {
+    "id": "16",
+    "title": "Free Fire",
+    "coverPhoto": "https://i.ibb.co.com/rKJDgZd4/images-5.jpg",
+    "category": "Battle Royale",
+    "downloadLink": "https://ff.garena.com/",
+    "description": "Survive against 49 others in a 10-minute fast-paced battle royale showdown.",
+    "ratings": "4.3",
+    "developer": "Garena"
+  }
+]
