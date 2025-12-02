@@ -11,6 +11,8 @@ import GamesDetails from "../Components/GamesDetails";
 import PrivateRouter from "../PrivateRouter/PrivateRouter";
 import ForgotPassword from "../Components/ForgotPassword";
 import Loading from "../Components/Loading";
+import Blog from "../pages/Blog";
+import Contact from "../pages/Contact";
 
 const router = createBrowserRouter([
   {
@@ -39,9 +41,9 @@ const router = createBrowserRouter([
       {
         path: "/game-details/:id",
         element: (
-          <PrivateRouter>
-            <GamesDetails />
-          </PrivateRouter>
+          // <PrivateRouter>
+          <GamesDetails />
+          // </PrivateRouter>
         ),
         loader: async ({ params }) => {
           const res = await fetch("/games.json");
@@ -73,6 +75,14 @@ const router = createBrowserRouter([
       {
         path: "/about",
         element: <AboutUs />,
+      },
+      {
+        path: "/blog",
+        element: <Blog />,
+      },
+      {
+        path: "/contact",
+        element: <Contact />,
       },
       {
         path: "/forgot-password",

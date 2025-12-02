@@ -7,7 +7,18 @@
     "downloadLink": "https://www.pubgmobile.com/en-US/home.shtml",
     "description": "PUBG Mobile is a fast-paced battle royale game where players fight for survival, strategy, and victory on dynamic maps.",
     "ratings": "4.5",
-    "developer": "Krafton"
+    "developer": "Krafton",
+    "releaseYear": 2018,
+    "platform": ["PC", "Mobile", "Xbox", "PS4"],
+    "size": "1.5 GB",
+    "isMultiplayer": true,
+    "tags": ["Battle Royale", "Shooter", "Multiplayer"],
+    "ageRating": "T",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "Unreal Engine 4",
+    "achievements": true,
+    "dlcAvailable": false
   },
   {
     "id": "2",
@@ -17,7 +28,18 @@
     "downloadLink": "https://www.epicgames.com/fortnite",
     "description": "A colorful and creative battle royale game where you can build, fight, and survive with friends.",
     "ratings": "4.7",
-    "developer": "Epic Games"
+    "developer": "Epic Games",
+    "releaseYear": 2017,
+    "platform": ["PC", "Mobile", "Xbox", "PS4", "Switch"],
+    "size": "2 GB",
+    "isMultiplayer": true,
+    "tags": ["Battle Royale", "Shooter", "Creative", "Multiplayer"],
+    "ageRating": "T",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "Unreal Engine 4",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "3",
@@ -27,7 +49,18 @@
     "downloadLink": "https://playvalorant.com/",
     "description": "Valorant blends tactical shooting with character abilities, creating a dynamic and competitive experience.",
     "ratings": "4.6",
-    "developer": "Riot Games"
+    "developer": "Riot Games",
+    "releaseYear": 2020,
+    "platform": ["PC"],
+    "size": "8 GB",
+    "isMultiplayer": true,
+    "tags": ["Shooter", "Tactical", "Multiplayer", "Competitive"],
+    "ageRating": "T",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "Unreal Engine",
+    "achievements": true,
+    "dlcAvailable": false
   },
   {
     "id": "4",
@@ -37,7 +70,18 @@
     "downloadLink": "https://www.minecraft.net/",
     "description": "Explore infinite worlds, build everything from simple homes to grand castles in this pixel adventure.",
     "ratings": "4.9",
-    "developer": "Mojang Studios"
+    "developer": "Mojang Studios",
+    "releaseYear": 2011,
+    "platform": ["PC", "Mobile", "Xbox", "PS4", "Switch"],
+    "size": "200 MB",
+    "isMultiplayer": true,
+    "tags": ["Sandbox", "Adventure", "Creative", "Multiplayer"],
+    "ageRating": "E10+",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Single Player / Multiplayer",
+    "engine": "Java",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "5",
@@ -47,7 +91,18 @@
     "downloadLink": "https://innersloth.com/",
     "description": "Find the impostor among your crewmates in this fun, chaotic, and suspicious space adventure.",
     "ratings": "4.3",
-    "developer": "Innersloth"
+    "developer": "Innersloth",
+    "releaseYear": 2018,
+    "platform": ["PC", "Mobile", "Switch"],
+    "size": "70 MB",
+    "isMultiplayer": true,
+    "tags": ["Party", "Multiplayer", "Casual", "Indie"],
+    "ageRating": "E10+",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "Unity",
+    "achievements": true,
+    "dlcAvailable": false
   },
   {
     "id": "6",
@@ -57,7 +112,18 @@
     "downloadLink": "https://www.callofduty.com/mobile",
     "description": "COD Mobile brings iconic maps, weapons, and fast-paced multiplayer to your fingertips.",
     "ratings": "4.6",
-    "developer": "Activision"
+    "developer": "Activision",
+    "releaseYear": 2019,
+    "platform": ["Mobile"],
+    "size": "2 GB",
+    "isMultiplayer": true,
+    "tags": ["Shooter", "Multiplayer", "Action"],
+    "ageRating": "T",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "Unity",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "7",
@@ -67,7 +133,18 @@
     "downloadLink": "https://genshin.hoyoverse.com/",
     "description": "Explore a vast open world filled with magic, mystery, and unforgettable characters.",
     "ratings": "4.8",
-    "developer": "HoYoverse"
+    "developer": "HoYoverse",
+    "releaseYear": 2020,
+    "platform": ["PC", "Mobile", "PS4", "PS5", "Switch"],
+    "size": "12 GB",
+    "isMultiplayer": true,
+    "tags": ["RPG", "Open World", "Adventure", "Multiplayer"],
+    "ageRating": "T",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Single Player / Multiplayer",
+    "engine": "Unity",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "8",
@@ -77,7 +154,18 @@
     "downloadLink": "https://www.ea.com/games/apex-legends",
     "description": "A squad-based battle royale with unique heroes and fast, fluid gameplay.",
     "ratings": "4.6",
-    "developer": "Respawn Entertainment"
+    "developer": "Respawn Entertainment",
+    "releaseYear": 2019,
+    "platform": ["PC", "Xbox", "PS4"],
+    "size": "22 GB",
+    "isMultiplayer": true,
+    "tags": ["Battle Royale", "Shooter", "Multiplayer", "Squads"],
+    "ageRating": "T",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "Source Engine",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "9",
@@ -87,7 +175,18 @@
     "downloadLink": "https://www.stardewvalley.net/",
     "description": "Build your farm, fall in love, and live the simple country life in this relaxing indie gem.",
     "ratings": "4.7",
-    "developer": "ConcernedApe"
+    "developer": "ConcernedApe",
+    "releaseYear": 2016,
+    "platform": ["PC", "Mobile", "Switch"],
+    "size": "500 MB",
+    "isMultiplayer": true,
+    "tags": ["Simulation", "Farming", "Casual", "Indie"],
+    "ageRating": "E10+",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Single Player / Multiplayer",
+    "engine": "C#",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "10",
@@ -97,7 +196,18 @@
     "downloadLink": "https://www.rocketleague.com/",
     "description": "High-octane car soccer action with insane stunts and fast-paced multiplayer matches.",
     "ratings": "4.4",
-    "developer": "Psyonix"
+    "developer": "Psyonix",
+    "releaseYear": 2015,
+    "platform": ["PC", "PS4", "Xbox", "Switch"],
+    "size": "1 GB",
+    "isMultiplayer": true,
+    "tags": ["Sports", "Racing", "Multiplayer", "Action"],
+    "ageRating": "E",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "Unreal Engine 3",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "11",
@@ -107,7 +217,18 @@
     "downloadLink": "https://www.supergiantgames.com/games/hades/",
     "description": "Battle through the Underworld as Zagreus in this award-winning rogue-like adventure.",
     "ratings": "4.8",
-    "developer": "Supergiant Games"
+    "developer": "Supergiant Games",
+    "releaseYear": 2018,
+    "platform": ["PC", "Switch"],
+    "size": "15 GB",
+    "isMultiplayer": false,
+    "tags": ["Action RPG", "Rogue-like", "Single Player"],
+    "ageRating": "T",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Single Player",
+    "engine": "Havok",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "12",
@@ -117,7 +238,18 @@
     "downloadLink": "https://www.cyberpunk.net/",
     "description": "A futuristic open-world RPG filled with neon lights, chaos, and deep storytelling.",
     "ratings": "4.2",
-    "developer": "CD Projekt Red"
+    "developer": "CD Projekt Red",
+    "releaseYear": 2020,
+    "platform": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X"],
+    "size": "70 GB",
+    "isMultiplayer": false,
+    "tags": ["RPG", "Open World", "Single Player"],
+    "ageRating": "M",
+    "language": ["English", "Polish", "French", "German"],
+    "mode": "Single Player",
+    "engine": "REDengine 4",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "13",
@@ -127,7 +259,18 @@
     "downloadLink": "https://thewitcher.com/en/witcher3",
     "description": "Play as Geralt of Rivia and embark on an epic journey through a war-torn fantasy world.",
     "ratings": "4.9",
-    "developer": "CD Projekt Red"
+    "developer": "CD Projekt Red",
+    "releaseYear": 2015,
+    "platform": ["PC", "PS4", "PS5", "Xbox One", "Xbox Series X", "Switch"],
+    "size": "50 GB",
+    "isMultiplayer": false,
+    "tags": ["RPG", "Open World", "Single Player"],
+    "ageRating": "M",
+    "language": ["English", "Polish", "French", "German"],
+    "mode": "Single Player",
+    "engine": "REDengine 3",
+    "achievements": true,
+    "dlcAvailable": true
   },
   {
     "id": "14",
@@ -137,7 +280,18 @@
     "downloadLink": "https://supercell.com/en/games/clashofclans/",
     "description": "Build your village, train troops, and battle millions of players worldwide.",
     "ratings": "4.6",
-    "developer": "Supercell"
+    "developer": "Supercell",
+    "releaseYear": 2012,
+    "platform": ["Mobile"],
+    "size": "100 MB",
+    "isMultiplayer": true,
+    "tags": ["Strategy", "Multiplayer", "Casual"],
+    "ageRating": "E10+",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "C++",
+    "achievements": true,
+    "dlcAvailable": false
   },
   {
     "id": "15",
@@ -147,7 +301,18 @@
     "downloadLink": "https://www.kiloo.com/games/subway-surfers/",
     "description": "Run, dodge, and jump through trains in this endless runner classic.",
     "ratings": "4.4",
-    "developer": "Kiloo & SYBO"
+    "developer": "Kiloo & SYBO",
+    "releaseYear": 2012,
+    "platform": ["Mobile"],
+    "size": "150 MB",
+    "isMultiplayer": false,
+    "tags": ["Arcade", "Runner", "Casual"],
+    "ageRating": "E",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Single Player",
+    "engine": "Unity",
+    "achievements": true,
+    "dlcAvailable": false
   },
   {
     "id": "16",
@@ -157,6 +322,17 @@
     "downloadLink": "https://ff.garena.com/",
     "description": "Survive against 49 others in a 10-minute fast-paced battle royale showdown.",
     "ratings": "4.3",
-    "developer": "Garena"
+    "developer": "Garena",
+    "releaseYear": 2017,
+    "platform": ["Mobile"],
+    "size": "500 MB",
+    "isMultiplayer": true,
+    "tags": ["Battle Royale", "Shooter", "Multiplayer"],
+    "ageRating": "T",
+    "language": ["English", "Spanish", "French", "German"],
+    "mode": "Multiplayer",
+    "engine": "Unity",
+    "achievements": true,
+    "dlcAvailable": true
   }
 ]
